@@ -81,3 +81,19 @@ Or for example, that the dialog closes if we choose the second answer:
 ![line](https://github.com/user-attachments/assets/a33492bf-6b7b-4a6f-8793-bdc34ae4a6cd)
 
 **OnDialogueClicked** - Called if the player clicked in an empty area in the dialogue! You can use it to skip dialogs, for example!
+
+![line](https://github.com/user-attachments/assets/a33492bf-6b7b-4a6f-8793-bdc34ae4a6cd)
+
+Almost there! Now we need to show our mouse cursor and set the focus while creating the dialog!
+
+![image](https://github.com/user-attachments/assets/e3a7a0cc-8e52-4a5f-970e-b1ae0d0b1095)
+
+You also need to hide the mouse cursor and remove the focus during dialog closing:
+
+![image](https://github.com/user-attachments/assets/38427937-a345-45b3-aa14-dec9758b59e4)
+
+![line](https://github.com/user-attachments/assets/a33492bf-6b7b-4a6f-8793-bdc34ae4a6cd)
+
+![image](https://github.com/user-attachments/assets/c84a83f3-f72a-48e1-ba3e-d9c49bee2ab8)
+
+![image](https://github.com/user-attachments/assets/b7c3d057-ec42-4803-a0fe-d14ee49877fb)
