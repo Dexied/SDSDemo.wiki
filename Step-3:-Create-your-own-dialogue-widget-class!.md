@@ -22,15 +22,18 @@ First, let's create three widgets and inherit them from our c++ widgets
 
 
 1. from SDSDialogueUserWidget
+
 ![image](https://github.com/user-attachments/assets/4780685b-7beb-4805-af66-9c75bcb92252)
 ![image](https://github.com/user-attachments/assets/c9d421de-8efe-41bf-a381-35d0efda457f)
 
 
 2. from SDSDialogueMessageUserWidget
+
 ![image](https://github.com/user-attachments/assets/49463eb2-362a-45e2-972e-07aa3fee3e45)
 ![image](https://github.com/user-attachments/assets/c3b22b69-5c32-4d62-b7da-2a925ede46ea)
 
 3. from SDSDialogueAnswerUserWidget
+
 ![image](https://github.com/user-attachments/assets/f2521d0b-8ca1-444d-b997-526fb01bcbdb)
 ![image](https://github.com/user-attachments/assets/407f3b5f-1f64-4c2f-98b2-15007d4d5009)
 
