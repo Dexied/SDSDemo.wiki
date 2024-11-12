@@ -128,3 +128,58 @@ Now from this variable set the text of your TextBlock (in Event Construct):
 
 ![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
 
+Now open your DialogueMessage widget:
+
+![image](https://github.com/user-attachments/assets/882305b6-551c-4e9b-ae3d-dd25f6932ae3)
+
+
+Add only the TextBlock element:
+
+![image](https://github.com/user-attachments/assets/532d6961-4517-420c-92b6-af28bbc5313b)
+
+
+Enable the IsVariable checkbox and change the font size:
+
+![image](https://github.com/user-attachments/assets/e4c1954d-4422-4b64-aafd-de4017d430f5)
+
+![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
+
+You can use RichTextBlock instead of TextBlock to change the color of text in your dialog (for example, when you want to change the color of a single word in the text). More info about RichTextBlock here: [Rich Text Block UE Doc!](https://www.unrealengine.com/de/tech-blog/advanced-text-styling-with-rich-text-block)
+
+![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
+
+Switch to Grapth:
+
+![image](https://github.com/user-attachments/assets/530439c3-3cfa-4d74-8d33-41b20bd727e2)
+
+
+Find and call the DialogueMessage variable:
+
+![image](https://github.com/user-attachments/assets/d27292d4-7217-438b-a534-e480e95cdcd4)
+
+![image](https://github.com/user-attachments/assets/b7c75bf2-3275-4b61-ab59-636ef6a5e1d5)
+
+
+Set the text from the variable to your TextBlock:
+
+![image](https://github.com/user-attachments/assets/7311a8e3-02b7-4dc8-9def-3a08b5f940d8)
+
+![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
+
+Now we need to override **"On Mouse Button Down"** function, you can find it in the functions section:
+
+![image](https://github.com/user-attachments/assets/96c19bfd-82e9-4b03-91da-c7c09bd1db68)
+
+![image](https://github.com/user-attachments/assets/17e0def3-5e63-4228-8792-ca15694879f8)
+
+Call the SelectDialogueMessage function here:
+
+![image](https://github.com/user-attachments/assets/b09b3d50-18af-49db-97c3-ee75ff22aed9)
+
+
+Compile and save!
+
+![image](https://github.com/user-attachments/assets/6bcdd666-d3ca-42ea-8f67-271652eae3a3)
+
+
+![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
