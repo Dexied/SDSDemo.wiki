@@ -208,3 +208,68 @@ Then enable "IsVariable" option in HorizontalBox and rename it to "Horizontalbox
 
 ![image](https://github.com/user-attachments/assets/def7c2d3-4cc1-434c-ac73-7aa6dd1dddcc)
 
+
+![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
+
+You can add some DialogueMessage and DialogueAnswer elements to the ScrollBox and HorizontalBox to see how it would look during the game:
+
+![image](https://github.com/user-attachments/assets/4bd9f0d4-6d98-4d9a-bc55-558d1ca6a17a)
+
+![image](https://github.com/user-attachments/assets/7899edc5-f962-45da-ab4f-13477d3eff15)
+
+![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
+
+Now open Graph:
+
+![image](https://github.com/user-attachments/assets/03598b84-71ba-4e29-b48c-972a3a3b8f3c)
+
+
+Override two Events here:
+
+1. Event **OnDialogueMessagesChanged**
+
+![image](https://github.com/user-attachments/assets/e3d6e862-f878-4b70-9196-c7446b066773)
+
+![image](https://github.com/user-attachments/assets/df32d88c-236f-4c4d-a3f2-dc72becb9347)
+
+Drag and Drop ScrollBox_Messages here:
+
+![image](https://github.com/user-attachments/assets/6d246c19-1290-4e5f-aabe-6fe0177a7e13)
+
+
+Clear old DialogueMessages, then create new DialogueMessages widgets and add them to the ScrollBox
+
+![image](https://github.com/user-attachments/assets/1614fe97-fec4-474b-8870-3cb8c31c9a38)
+
+
+2. Event **OnDialogueAnswersChanged**
+
+![image](https://github.com/user-attachments/assets/5bcea0c8-f7b6-4863-a239-000e37883bd5)
+
+
+Drag and Drop HorizontalBox_Answers here:
+
+![image](https://github.com/user-attachments/assets/629b2429-0b3a-45b1-92dd-bb066d7dfd44)
+
+Clear old answers, then create new DialogueAnswers widgets and add them to the HorizontalBox!
+
+![image](https://github.com/user-attachments/assets/28ddd63f-dc1d-47e1-9aa3-1d433d25cd7b)
+
+![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
+
+Don't forget to specify the widget classes in CreateDialogueMessageWidget and CreateDialogueAnswerWidget:
+
+![image](https://github.com/user-attachments/assets/cc24b6cb-dba1-42c3-a27c-ee84f6b5ec8f)
+
+![image](https://github.com/user-attachments/assets/9c666203-ce43-4f7b-ac91-9fd9bdd6cba2)
+
+![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
+
+Call the DialogueMessages and DialogueAsnwers variables:
+
+![image](https://github.com/user-attachments/assets/3757b8bc-ee59-457d-a1d3-566ae6951fee)
+
+![image](https://github.com/user-attachments/assets/38cfa092-5fb1-4b95-b162-0258a5d30418)
+
+![image](https://github.com/user-attachments/assets/519034a5-2352-4402-8db0-ca609afa5907)
+
