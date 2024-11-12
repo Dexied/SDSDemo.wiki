@@ -53,3 +53,31 @@ You can also add or delete your answers during the game!
 
 ![line](https://github.com/user-attachments/assets/a33492bf-6b7b-4a6f-8793-bdc34ae4a6cd)
 
+**OnDialogueMessageClicked** - An event that will be triggered if the player clicks on the text! This isn't usually used, but you may need it!
+
+![image](https://github.com/user-attachments/assets/dd3555b0-0d20-4750-b35e-1830bebfa283)
+
+![line](https://github.com/user-attachments/assets/a33492bf-6b7b-4a6f-8793-bdc34ae4a6cd)
+
+**OnDialogueAnswerSelected** - An event that will trigger if the player chooses one of the answers!
+
+![image](https://github.com/user-attachments/assets/1afea3d4-654f-4a7c-9b34-bae6796316c2)
+
+As you can see, with AnswerTag we can now find out which answer the player has chosen!
+
+![image](https://github.com/user-attachments/assets/d6e609b6-f1ef-4833-a0bd-85e7a498c106)
+
+
+
+For example, let's make an additional text appear in the dialogue when an answer is selected:
+
+![image](https://github.com/user-attachments/assets/8a229839-f599-4dda-b8ae-fdc66b11ae9d)
+
+
+Or for example, that the dialog closes if we choose the second answer:
+
+![image](https://github.com/user-attachments/assets/1c81911a-d32c-479b-8443-344010fb9661)
+
+![line](https://github.com/user-attachments/assets/a33492bf-6b7b-4a6f-8793-bdc34ae4a6cd)
+
+**OnDialogueClicked** - Called if the player clicked in an empty area in the dialogue! You can use it to skip dialogs, for example!
