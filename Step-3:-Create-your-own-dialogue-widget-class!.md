@@ -122,7 +122,7 @@ now find the **DialogueAnswer** variable in the empty space and call it:
 ![image](https://github.com/user-attachments/assets/56362ba7-f556-423c-b73f-d492515e8e90)
 
 
-Now from this variable set the text of your TextBlock: 
+Now from this variable set the text of your TextBlock (in Event Construct): 
 
 ![image](https://github.com/user-attachments/assets/1883c6a3-88d6-4daf-ba61-c4be99c4fce2)
 
