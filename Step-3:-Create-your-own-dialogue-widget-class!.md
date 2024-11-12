@@ -66,3 +66,65 @@ You can choose the elements right here:
 It should look like this: 
 
 ![image](https://github.com/user-attachments/assets/d3c42f7b-143b-4f32-b71e-3a551514382e)
+
+![image](https://github.com/user-attachments/assets/e0fcbe5b-273d-4525-b7e9-021cf0765c09)
+
+![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
+
+1. Select SizeBox and set the size as in the screenshot:
+
+![image](https://github.com/user-attachments/assets/c1c9775c-5dc0-4eba-b053-6f4a7161e4ee)
+
+![image](https://github.com/user-attachments/assets/175c32f8-903a-44a0-b089-22661882bf45)
+
+
+2. Select Button and change BackgroundColor:
+
+![image](https://github.com/user-attachments/assets/02a6896c-5215-4b24-afde-ccfb6d4c091d)
+
+![image](https://github.com/user-attachments/assets/91371f4f-43d3-4c3e-ba04-a8d65a311b1a)
+
+
+
+3. Select TextBlock and enable IsVariable option:
+
+![image](https://github.com/user-attachments/assets/f4447ea8-d0fb-4a7a-a468-d2686bc40c15)
+
+![image](https://github.com/user-attachments/assets/57e84165-a8b0-44b2-97fb-376526671e9a)
+
+
+also change font size in TextBlock:
+
+![image](https://github.com/user-attachments/assets/f85b7458-4af9-45f0-ae9f-e0630600972d)
+
+
+![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
+
+Switch to the button and add the OnPressed event.
+
+![image](https://github.com/user-attachments/assets/367fd3f5-3aa3-4a55-a79a-b9897b2501a9)
+
+![image](https://github.com/user-attachments/assets/e9d8bb2e-a2a8-4022-b9e3-fc6f318fa2f3)
+
+You'll get an event like this: 
+
+![image](https://github.com/user-attachments/assets/d570058a-4d0a-4e97-9697-53bac18ffc4c)
+
+
+Call the SelectDialogueAnswer function here:
+
+![image](https://github.com/user-attachments/assets/9cee0205-a9c9-4e4f-a0a0-af4de385ea55)
+
+![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
+
+now find the **DialogueAnswer** variable in the empty space and call it:
+
+![image](https://github.com/user-attachments/assets/56362ba7-f556-423c-b73f-d492515e8e90)
+
+
+Now from this variable set the text of your TextBlock: 
+
+![image](https://github.com/user-attachments/assets/1883c6a3-88d6-4daf-ba61-c4be99c4fce2)
+
+![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
+
