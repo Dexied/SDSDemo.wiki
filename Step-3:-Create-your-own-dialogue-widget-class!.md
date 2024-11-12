@@ -181,5 +181,30 @@ Compile and save!
 
 ![image](https://github.com/user-attachments/assets/6bcdd666-d3ca-42ea-8f67-271652eae3a3)
 
-
 ![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
+
+Now let's customize the main widget - open DialogueWidget:
+
+![image](https://github.com/user-attachments/assets/6a60de1d-ceeb-4928-a549-d3ffa0b1bf21)
+
+Add CanvasPanel! Then ScrollBox, and HorizontalBox to it:
+
+![image](https://github.com/user-attachments/assets/9c1d1ee6-cde0-49c0-8a6a-a228c6c5c808)
+
+ScrollBox: 
+
+![image](https://github.com/user-attachments/assets/df6e2621-30a6-4674-a76d-a0f0d29e1546)
+
+HorizontalBox:
+
+![image](https://github.com/user-attachments/assets/1556a52a-36a4-4bda-8ebc-9829a5cd0b63)
+
+
+Enable "IsVariable" option in ScrollBox and rename it to "ScrollBox_Messages":
+
+![image](https://github.com/user-attachments/assets/8e6024d8-1f3a-43ae-8d61-a69e41bf0b4d)
+
+Then enable "IsVariable" option in HorizontalBox and rename it to "Horizontalbox_Answers":
+
+![image](https://github.com/user-attachments/assets/def7c2d3-4cc1-434c-ac73-7aa6dd1dddcc)
+
