@@ -278,6 +278,16 @@ Call Event OnDialogueMessagesChanged and Event OnDialogueAnswersChanged in Event
 
 ![image](https://github.com/user-attachments/assets/217b37ad-67f7-4d61-83c7-b820d0c171ca)
 
+![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
+
+Also override the OnMouseButtonDown function!
+
+![image](https://github.com/user-attachments/assets/f2c3cfc1-d3e7-472b-9680-559098d6b688)
+
+Call here “CallOnDialogueClickedDelegate”, this is to make our delegate triggered when the dialog is clicked! It's not necessary if you don't use this function, but it might come in handy!
+
+![image](https://github.com/user-attachments/assets/c153b6ce-3a1b-4d4d-9b20-0505d9ce7929)
+
 
 Compile and Save!
 
