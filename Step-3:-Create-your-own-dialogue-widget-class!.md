@@ -48,3 +48,21 @@ You should get 3 widgets:
 **MAKE SURE YOU CREATE WIDGETS IN THE PROJECT FOLDER AND NOT IN THE PLUGIN FOLDER!!! IF YOU CREATE DIALOG WIDGETS IN THE PLUGIN FOLDER, THEY WILL DISAPPEAR AFTER THE NEXT PLUGIN UPDATE!**
 
 ![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
+
+First, let's customize the DialogueAnswer widget, open it:
+
+![image](https://github.com/user-attachments/assets/b1d24a70-f5f8-4ea0-8102-ae087275f383)
+
+Add the panels in this order:
+* SizeBox
+** Button
+*** TextBlock
+
+You can choose the elements right here:
+
+![image](https://github.com/user-attachments/assets/28090e6d-59ca-4c84-837b-09567976bc0b)
+
+
+It should look like this: 
+
+![image](https://github.com/user-attachments/assets/d3c42f7b-143b-4f32-b71e-3a551514382e)
