@@ -273,3 +273,8 @@ Call the DialogueMessages and DialogueAsnwers variables:
 
 ![image](https://github.com/user-attachments/assets/519034a5-2352-4402-8db0-ca609afa5907)
 
+
+Call Event OnDialogueMessagesChanged and Event OnDialogueAnswersChanged in Event Construct to have our Messages and Answers updated when a dialog is created!
+
+![image](https://github.com/user-attachments/assets/217b37ad-67f7-4d61-83c7-b820d0c171ca)
+
