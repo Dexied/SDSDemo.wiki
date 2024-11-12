@@ -14,3 +14,37 @@ If you look at the templates, you will see that the dialogue system consists of 
 2. DialogueMessageUserWidget - is the text we display during a dialog.
 3. DialogueAnswerUserWidget - is an answer (button) that the player can press during the dialog.
 
+![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
+
+First, let's create three widgets and inherit them from our c++ widgets
+
+![image](https://github.com/user-attachments/assets/fe4e2f6a-cfd3-43c9-97ea-0a4d8ab2e4ca)
+
+
+1. from SDSDialogueUserWidget
+![image](https://github.com/user-attachments/assets/4780685b-7beb-4805-af66-9c75bcb92252)
+
+![image](https://github.com/user-attachments/assets/c9d421de-8efe-41bf-a381-35d0efda457f)
+
+
+2. from SDSDialogueMessageUserWidget
+![image](https://github.com/user-attachments/assets/49463eb2-362a-45e2-972e-07aa3fee3e45)
+
+![image](https://github.com/user-attachments/assets/c3b22b69-5c32-4d62-b7da-2a925ede46ea)
+
+3. from SDSDialogueAnswerUserWidget
+![image](https://github.com/user-attachments/assets/f2521d0b-8ca1-444d-b997-526fb01bcbdb)
+
+![image](https://github.com/user-attachments/assets/407f3b5f-1f64-4c2f-98b2-15007d4d5009)
+
+
+You should get 3 widgets:
+
+![image](https://github.com/user-attachments/assets/f2125749-5ef7-4cca-8819-f394c66879c1)
+
+
+![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
+
+**MAKE SURE YOU CREATE WIDGETS IN THE PROJECT FOLDER AND NOT IN THE PLUGIN FOLDER!!! IF YOU CREATE DIALOG WIDGETS IN THE PLUGIN FOLDER, THEY WILL DISAPPEAR AFTER THE NEXT PLUGIN UPDATE!**
+
+![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
