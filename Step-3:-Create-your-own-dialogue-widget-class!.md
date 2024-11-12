@@ -284,3 +284,11 @@ Compile and Save!
 ![image](https://github.com/user-attachments/assets/7403bfbf-59bb-4b9c-928f-6456e7960f36)
 
 ![line](https://github.com/user-attachments/assets/e83fee1d-e5f1-4245-a0b7-fd7187280555)
+
+Now the only thing left to do is to test how it works! Let's open the Blueprint where we created the dialog during the interaction (from Step 2) and point to our newly created Dialogue Widget Class!
+
+![image](https://github.com/user-attachments/assets/8e1cc1db-70da-4e77-9d83-1574bd430e20)
+
+Everything's working!
+
+![image](https://github.com/user-attachments/assets/0590e9dd-fbee-4ae2-b432-b054c191577e)
