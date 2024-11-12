@@ -41,3 +41,15 @@ Let's write something in here:
 
 ![line](https://github.com/user-attachments/assets/a33492bf-6b7b-4a6f-8793-bdc34ae4a6cd)
 
+**DialogueAnswers** - These are your answers (buttons) that the player will choose! Use a different AnswerTag for each answer choice so that we can then determine which answer the player chose!
+
+![image](https://github.com/user-attachments/assets/7d19eabe-59a7-4674-a064-2914171c820c)
+
+
+You can also add or delete your answers during the game!
+
+![image](https://github.com/user-attachments/assets/2422b000-e898-4ad8-95d4-56762415100e)
+
+
+![line](https://github.com/user-attachments/assets/a33492bf-6b7b-4a6f-8793-bdc34ae4a6cd)
+
